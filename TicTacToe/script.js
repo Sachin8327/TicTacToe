@@ -6,6 +6,7 @@ let msg = document.querySelector("#msg");
 
 let turnO = true;  
 let count = 0; 
+let isMuted = false; 
 
 let clickSound = new Audio("click.mp3");    
 let bgMusic = new Audio("bg.mp3"); 
