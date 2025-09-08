@@ -9,7 +9,7 @@ let count = 0;
 
 let clickSound = new Audio("click.mp3");    
 let bgMusic = new Audio("bg.mp3"); 
-let winMusic = new Audio("winMusic.wav");  
+let winMusic = new Audio("WinMusic.wav");  
 
 bgMusic.loop = true;  
 bgMusic.volume = 0.4;  
@@ -129,7 +129,7 @@ const showWinner = (winner) => {
   bgMusic.pause();
 
   winMusic.currentTime = 0;
-  if (!isMuted) WinMusic.play();
+  if (!isMuted) winMusic.play();
   
   fireConfetti();
 };
@@ -147,6 +147,7 @@ const checkWinner = () => {
       }
     }
   }
+ return false;
 };
 
 newGameBtn.addEventListener("click", resetGame);
